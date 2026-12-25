@@ -1,0 +1,32 @@
+A Christmas Letter to Meng Lab • December 25, 2026
+
+Christmas Popup Card © 2025 Francesco Dammacco
+https://github.com/dammafra/christmas-popup-card
+Reference revision ea5d1d9604fd28448868ed07206dd0eafc234909
+Modified December 25, 2026 for Kaixuan and Meng Lab.
+The program and modifications are provided under GNU AGPL version 3.
+No warranty is provided. The complete corresponding source for this release
+is available at ./source.zip alongside index.html, including the original
+procedural geometry, derived animation tracks, drawing tools and build files.
+
+Upstream contributions include React Three Fiber scene organization, the
+visual viewport hook, and sampled open/bounce curves from the Blender GLB.
+The hinge axis, attachment system, scenes, camera choreography, letter,
+audio and interaction controls were changed. All visible 3D designs were
+made for this edition. The upstream textured models, Vara path files, AR
+assets, fonts, editor and URL shortener are not distributed.
+
+EB Garamond Regular and Italic, Great Vibes, Parisienne and Cormorant
+Garamond Regular use SIL Open Font License 1.1. Local Latin WOFF2s were
+obtained from Fontsource 5.3.1. See the four separate font license files
+in this directory for full attribution and conditions. No text is fetched
+from a font service. See dependencies.txt for MIT and BSD notices including
+Three.js, React, React DOM and React Three Fiber. The bundled React
+reconciler is covered by React's MIT notice.
+
+The instrumental was created for this edition with OpenAI Sound, with no
+reference recording or score. A chime is excerpted from the same output.
+Paper friction is synthesized locally. Rights in the new visuals and audio,
+to the extent held, are made available with the program under AGPL-3.0.
+No claim of exclusivity is made for generated material. The font and library
+licenses remain in effect. No third-party brand assets or lab data are used.
